@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Aethervale logo">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123a55"/>
+      <stop offset="1" stop-color="#071826"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f9add"/>
+      <stop offset="0.55" stop-color="#8fd0ee"/>
+      <stop offset="1" stop-color="#d9f2e9"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#63c7d4"/>
+      <stop offset="1" stop-color="#1f7fa8"/>
+    </linearGradient>
+    <linearGradient id="farMtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef5f8"/>
+      <stop offset="1" stop-color="#8fb4c4"/>
+    </linearGradient>
+    <linearGradient id="nearMtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4d7d8f"/>
+      <stop offset="1" stop-color="#2b5568"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe9a8" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#ffd166" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffd166" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="sceneClip"><rect x="34" y="34" width="444" height="444" rx="82"/></clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="508" height="508" rx="116" fill="url(#frame)"/>
+  <rect x="14" y="14" width="484" height="484" rx="102" fill="none" stroke="#f2b94b" stroke-opacity="0.35" stroke-width="3"/>
+
+  <g clip-path="url(#sceneClip)">
+    <rect x="34" y="34" width="444" height="444" fill="url(#sky)"/>
+
+    <!-- sun -->
+    <circle cx="382" cy="118" r="86" fill="url(#sunGlow)"/>
+    <circle cx="382" cy="118" r="34" fill="#ffcf5c"/>
+    <circle cx="382" cy="118" r="34" fill="none" stroke="#ffe9a8" stroke-width="4"/>
+
+    <!-- clouds -->
+    <g fill="#ffffff" opacity="0.88">
+      <ellipse cx="122" cy="104" rx="52" ry="17"/>
+      <ellipse cx="158" cy="92" rx="38" ry="14"/>
+      <ellipse cx="286" cy="82" rx="42" ry="13" opacity="0.75"/>
+    </g>
+
+    <!-- far snowy range -->
+    <path d="M34 300 L128 168 L196 252 L256 132 L330 238 L392 158 L478 282 L478 478 L34 478 Z" fill="url(#farMtn)"/>
+    <path d="M256 132 L286 184 L262 176 L244 194 L230 166 Z" fill="#ffffff"/>
+    <path d="M128 168 L154 206 L132 198 L116 214 L104 190 Z" fill="#ffffff" opacity="0.9"/>
+    <path d="M392 158 L416 196 L394 188 L380 202 L370 180 Z" fill="#ffffff" opacity="0.9"/>
+
+    <!-- near teal ridges left/right of falls -->
+    <path d="M34 478 L34 330 L150 292 L226 336 L226 478 Z" fill="url(#nearMtn)"/>
+    <path d="M478 478 L478 318 L372 288 L292 340 L292 478 Z" fill="url(#nearMtn)"/>
+    <path d="M34 330 L150 292 L226 336 L170 344 L96 328 L34 352 Z" fill="#6d99a8" opacity="0.65"/>
+    <path d="M478 318 L372 288 L292 340 L350 346 L424 330 L478 348 Z" fill="#6d99a8" opacity="0.6"/>
+
+    <!-- waterfall from the notch between ridges -->
+    <path d="M242 330 L272 330 L278 438 L236 438 Z" fill="#bdeef7"/>
+    <path d="M250 332 L258 332 L262 436 L248 436 Z" fill="#ffffff" opacity="0.9"/>
+    <path d="M264 332 L270 332 L274 436 L266 436 Z" fill="#8fd8ec" opacity="0.85"/>
+    <path d="M242 330 L272 330 L270 344 L244 344 Z" fill="#e8fbff"/>
+
+    <!-- lake -->
+    <ellipse cx="256" cy="442" rx="224" ry="42" fill="url(#lake)"/>
+    <path d="M96 436 Q150 424 204 437 T312 437 T420 436" fill="none" stroke="#c9f3f7" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+    <ellipse cx="256" cy="438" rx="52" ry="10" fill="#ffffff" opacity="0.55"/>
+
+    <!-- foreground hills -->
+    <path d="M34 478 L34 430 Q130 396 244 438 Q340 470 478 424 L478 478 Z" fill="#57984a"/>
+    <path d="M34 478 L34 452 Q170 424 300 458 Q400 482 478 452 L478 478 Z" fill="#437d3c"/>
+
+    <!-- dirt path -->
+    <path d="M246 478 Q252 458 248 442 L266 442 Q264 460 272 478 Z" fill="#cbb086"/>
+    <path d="M236 478 Q250 468 256 452 Q266 466 284 478 Z" fill="#bfa075"/>
+
+    <!-- pines -->
+    <g fill="#1f4d2e">
+      <path d="M82 452 L104 388 L126 452 Z"/>
+      <path d="M90 414 L104 376 L118 414 Z" fill="#2b6a3e"/>
+      <rect x="100" y="448" width="8" height="16" fill="#5d4225"/>
+      <path d="M404 456 L428 386 L452 456 Z"/>
+      <path d="M413 418 L428 380 L443 418 Z" fill="#2b6a3e"/>
+      <rect x="424" y="452" width="8" height="16" fill="#5d4225"/>
+    </g>
+
+    <!-- tiny cottage -->
+    <g>
+      <rect x="330" y="402" width="62" height="42" rx="4" fill="#f0e2c4"/>
+      <path d="M322 406 L361 378 L400 406 Z" fill="#b3542f"/>
+      <rect x="354" y="420" width="14" height="24" rx="3" fill="#6e4f30"/>
+      <rect x="338" y="412" width="12" height="12" rx="2" fill="#ffd98a"/>
+      <rect x="374" y="412" width="12" height="12" rx="2" fill="#ffd98a"/>
+      <rect x="376" y="384" width="9" height="18" fill="#8d877b"/>
+    </g>
+  </g>
+
+  <rect x="34" y="34" width="444" height="444" rx="82" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="3"/>
+</svg>

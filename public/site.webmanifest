@@ -1,0 +1,13 @@
+{
+  "name": "Aethervale — Procedural Open World",
+  "short_name": "Aethervale",
+  "description": "A fully playable procedural 3D open-world exploration game generated from a seed.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#081826",
+  "theme_color": "#0c2b40",
+  "icons": [
+    { "src": "/logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
